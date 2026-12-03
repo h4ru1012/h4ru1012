@@ -1,2 +1,2 @@
-`haru@h4ru.xyz\
-haru1012@proton.me`
+`haru@h4ru.xyz`\
+`haru1012@proton.me`
